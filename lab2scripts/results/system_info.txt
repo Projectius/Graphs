@@ -1,0 +1,11 @@
+Вс 29 ноя 2026 22:33:51 MSK
+Linux cachka 7.3.5-2-cachyos #1 SMP PREEMPT_DYNAMIC Fri, 20 Nov 2026 19:34:15 +0000 x86_64 GNU/Linux
+CPU(s):                                  12
+Model name:                              AMD Ryzen 5 3600 6-Core Processor
+Thread(s) per core:                      2
+Core(s) per socket:                      6
+Socket(s):                               1
+CPU(s) scaling MHz:                      100%
+NUMA node(s):                            1
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       6,9Gi       7,0Gi       166Mi       2,1Gi       8,6Gi
