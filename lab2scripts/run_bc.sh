@@ -10,7 +10,7 @@ ALGOS=${ALGOS:-"Level Async Outer"}
 SOURCES=${SOURCES:-256}        # число источников; 0 = все вершины (точный BC, долго)
 REPEATS=${REPEATS:-3}
 TIMEOUT=${TIMEOUT:-1800}       # секунд на один запуск
-OUT=${OUT:-results/results.csv}
+OUT=${OUT:-results/cluster_results.csv}
 
 if [ -z "${THREADS:-}" ]; then  # по умолчанию 1, 2, 4, ... до числа ядер
   THREADS=""; t=1; max=$(nproc)
